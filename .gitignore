@@ -1,0 +1,43 @@
+# Virtual machines, disks, snapshots and installers
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vbox
+*.vbox-prev
+*.vbox-tmp
+*.ova
+*.ovf
+*.sav
+*.nvram
+*.qcow2
+*.img
+*.msi
+*.exe
+Snapshots/
+VirtualBox VMs/
+
+# Credentials and sensitive material
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.p7b
+*.key
+*.pem
+*.kdbx
+secrets/
+credentials/
+
+# Local logs, artifacts and drafts
+output/
+outputs/
+exports/
+*.log
+*.bak
+*.tmp
+Thumbs.db
+Desktop.ini
+assets/screenshots/private/
